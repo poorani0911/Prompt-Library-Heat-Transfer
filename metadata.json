@@ -1,0 +1,5 @@
+{
+  "name": "Prompt Library for Heat Transfer Course",
+  "description": "An interactive prompt library for a Heat Transfer course. Select a topic, copy a Socratic learning prompt, and get redirected to Gemini to start your personalized tutoring session.",
+  "requestFramePermissions": []
+}
